@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Overlay1010">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+Engineer+%C2%B7+LLM+Application+Developer;Data+%E2%86%92+Model+%E2%86%92+Service;RAG+%7C+AI+Agent+%7C+Machine+Learning;Python+%7C+FastAPI+%7C+React" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
   <a href="#-소개">소개</a> ·
   <a href="#-프로젝트">프로젝트</a> ·
   <a href="#-기술">기술</a> ·
@@ -15,14 +21,23 @@
 
 ## 🙋 소개
 
-**최성욱 | AI 서비스 개발자 (LLM, 백엔드)**
+**최성욱 | AI 서비스 개발자**
 
-LLM 기능을 서비스에 붙이는 백엔드 개발을 해 왔습니다.
-LLM에게는 글쓰기나 근거 찾기처럼 판단이 필요한 일만 맡기고, 그 결과가 맞는지는 코드와 측정으로 확인합니다.
+데이터를 모으고 모델을 만든 뒤, 그 모델을 API와 화면까지 이어 실제로 쓰는 서비스로 만듭니다.
+다섯 프로젝트에서 LLM 에이전트, 머신러닝·딥러닝 모델, 백엔드 서버, 웹·앱 화면을 직접 만들었습니다.
 
-- LLM이 낸 근거는 코드가 원문과 대조하고, 원문에 없는 근거는 서버에서 버립니다.
+| 분야 | 직접 한 일 |
+|---|---|
+| LLM·에이전트 | LangGraph로 주간 학습 콘텐츠를 만드는 15단계 생성 파이프라인, 이력서 기반 공고 추천 RAG, 말을 듣고 편집 도구를 골라 MIDI를 고치는 에이전트 |
+| 머신러닝 | 카드 고객 이탈 조기경보 회귀 모델(AUC 0.63 → 0.73), 아파트 적정가 LightGBM 모델(오차율 5.19%), 데이터 누수·시점 검증 |
+| 딥러닝 | 오디오 → 음표 변환 모델(Basic Pitch)을 합성 데이터로 이어서 학습해 앱에 적용(조성 맞힘 63 → 69/88곡), RunPod GPU에서 트랜스포머 보정층 모델 학습(채택 기준을 못 넘어 넣지 않음) |
+| 백엔드 | FastAPI AI 서버(답변 판정·되묻기, 공고 추천), Kotlin·Spring Boot 학습 서버, 분석 API |
+| 프론트엔드·앱 | React 학생 화면 13개, Flutter 앱을 React 웹으로 전환, 지도 화면(Leaflet), Expo로 iOS·Android 앱 빌드 |
+
+일하는 방식
+
+- LLM에는 판단이 필요한 일만 맡기고, 결과는 코드가 원문과 대조합니다. 원문에 없는 근거는 서버에서 버립니다.
 - 통과 기준을 실측 전에 정하고, 같은 코드를 여러 번 돌려 측정 흔들림부터 잽니다.
-- 공고 수집에서 추천과 앱까지, 회귀 모델에서 분석 API와 대시보드까지 끝까지 연결해 봤습니다.
 - 구현에는 AI 코딩 도구(Claude Code)를 쓰고, 무엇을 만들지와 결과 검증은 직접 정합니다.
 
 ---
@@ -72,7 +87,8 @@ LLM에게는 글쓰기나 근거 찾기처럼 판단이 필요한 일만 맡기�
 - **설계** LLM에는 도구 선택과 설명만 맡기고, 음 계산·조성 분석·화음 점검은 직접 만든 엔진이 합니다.
 - **결과** 정답이 있는 명령·대화 에이전트 평가 **157/157**
 - **결과** 조성 분석 37곡에서 LLM 단독 평균 17곡, 직접 만든 엔진 **25곡** (버그 수정 후 28곡)이라 분석은 엔진에 맡김
-- **기술** Python·FastAPI·Anthropic Claude API(도구 호출), React·TypeScript, pytest·자체 LLM 평가 하네스
+- **딥러닝** 오디오를 MIDI로 바꾸는 Basic Pitch 모델의 뒤쪽 6층을 합성 루프로 이어서 학습해, 학습에 안 쓴 평가 묶음에서 모든 지표가 오르고 조성 맞힘 **63 → 69/88곡**. RunPod RTX 4090에서 Slakh2100 600곡으로 큰 모델(합성곱 + 트랜스포머)도 학습했지만, 음 F1은 0.46 → 0.52로 올라도 조성·노래 인식이 떨어지고 3배 느려 넣지 않음
+- **기술** Python·FastAPI·Anthropic Claude API(도구 호출), PyTorch·ONNX Runtime·RunPod, React·TypeScript, pytest·자체 LLM 평가 하네스
 
 ### 5. JeGap: 서울 아파트 적정가 예측
 
@@ -109,6 +125,7 @@ LLM에게는 글쓰기나 근거 찾기처럼 판단이 필요한 일만 맡기�
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white"/>
   <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
