@@ -2,72 +2,100 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%B5%9C%EC%84%B1%EC%9A%B1%EC%9E%85%EB%8B%88%EB%8B%A4%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
 <p align="center">
-  <img src="https://github.com/Overlay1010.png?size=320" width="160" alt="최성욱" />
+  <a href="#-소개">소개</a> ·
+  <a href="#-프로젝트">프로젝트</a> ·
+  <a href="#-기술">기술</a> ·
+  <a href="#-교육">교육</a> ·
+  <a href="#-연락처">연락처</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Overlay1010">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+Engineer+%C2%B7+LLM+Application+Developer;Data+%E2%86%92+Model+%E2%86%92+Service;RAG+%7C+AI+Agent+%7C+Machine+Learning;Python+%7C+FastAPI+%7C+React" alt="Typing SVG" />
-  </a>
-</p>
+## 🙋 소개
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Overlay1010&color=36bcf7&style=flat-square&label=Profile+Views" />
-  <a href="mailto:overlay1010@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-</p>
+**최성욱 | AI 서비스 개발자 (LLM, 백엔드)**
+
+LLM 기능을 서비스에 붙이는 백엔드 개발을 해 왔습니다.
+LLM에게는 글쓰기나 근거 찾기처럼 판단이 필요한 일만 맡기고, 그 결과가 맞는지는 코드와 측정으로 확인합니다.
+
+- LLM이 낸 근거는 코드가 원문과 대조하고, 원문에 없는 근거는 서버에서 버립니다.
+- 통과 기준을 실측 전에 정하고, 같은 코드를 여러 번 돌려 측정 흔들림부터 잽니다.
+- 공고 수집에서 추천과 앱까지, 회귀 모델에서 분석 API와 대시보드까지 끝까지 연결해 봤습니다.
+- 구현에는 AI 코딩 도구(Claude Code)를 쓰고, 무엇을 만들지와 결과 검증은 직접 정합니다.
 
 ---
 
-### 🙋‍♂️ About Me
+## 🚀 프로젝트
 
-> **최성욱 | AI Engineer · LLM Application Developer**
+> 숫자는 모두 개발 단계에서 정해 둔 평가 세트·데이터로 잰 값입니다. 괄호 안은 잰 개수나 비교 기준입니다.
 
-데이터 수집과 분석부터 머신러닝 모델링, LLM·RAG, AI 에이전트 개발까지 경험하며 AI 서비스를 만들고 있습니다.<br>
-모델을 학습시키는 데서 멈추지 않고, 실제 사용자가 쓸 수 있는 서비스로 연결하는 개발자를 목표로 합니다.<br>
-팀 프로젝트에서는 협업과 문제 해결을, 개인 프로젝트에서는 데이터 분석과 모델 개선 과정을 중요하게 생각합니다.
+### 1. 사고뭉치: 초등 서술형 사고력 학습 서비스
 
-**🧭 성장 흐름** &nbsp; 데이터 수집·DB 구축 → 머신러닝 모델링 → RAG·LLM 서비스 → AI 에이전트 서비스
+`팀 6명` `2026.10 ~ 12` `SK네트웍스 AI 캠프 최종 프로젝트` · [저장소](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-3TEAM) · [발표 자료](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-3TEAM/blob/develop/docs/presentation/presentation_%EC%B5%9C%EC%A2%85%EC%95%88.pdf)
+
+초등 3~6학년이 이야기 속 미션에 답하면 AI 캐릭터가 이유를 되묻고, 학부모는 그 기록을 AI 상담과 주간 리포트로 봅니다.
+
+- **내 역할** 주간 테마 생성 파이프라인(LangGraph, 15단계) 혼자 설계·구현, 서술형 답 판정·되묻기 API, 학생 학습 서버(Kotlin)
+- **결과** 지난 학습 기록 검색에서 다른 주 기록이 섞이던 비율 **0.108 → 0** (질문 120개), 재현율 Recall@3 **0.63 → 0.98** (기록 있는 질문 82개)
+- **결과** 되묻기 최악 응답 약 62초 → 전체 마감 **33초** (호출 쪽 대기 35초 안으로 묶음)
+- **기술** Kotlin·Spring Boot, Python·FastAPI·LangGraph, OpenAI·Google Veo, PostgreSQL·pgvector·RabbitMQ, React·TypeScript
+
+### 2. FOvia LXP: 부트캠프 LMS를 학습·취업 지원 서비스로 확장
+
+`팀 5명 → 4명` `2026.09 ~ 10` · [저장소 (React 버전)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-2Team) · [저장소 (Flutter 버전)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-3rd-2Team)
+
+학생이 '내 이력서에 맞는 공고'를 찾을 수 있게 학습·취업 지원 기능을 붙이고, Flutter·Firebase 버전을 React·Django·AWS로 다시 만들어 배포했습니다.
+
+- **내 역할** 채용공고 수집기(23,627건), 이력서 기반 공고 추천 RAG, 대화형 공고 검색(LangGraph 에이전트), 이력서 첨삭 속도 개선
+- **결과** 추천 후보의 경력·학력 조건 통과율 **41% → 95%** (조건 판정을 검색 단계로 앞당김)
+- **결과** 같은 대화형 질문 응답 **39초 → 10.9초**, 이력서 첨삭 **393초 → 138초** (결과 유지, 비용 약 +40%)
+- **기술** Python·FastAPI·LangGraph·OpenAI, Pinecone·PostgreSQL(RDS), Django Ninja·React·Expo, AWS EC2·S3·GitHub Actions
+
+### 3. CardOps: 신용카드 고객 이탈 조기경보
+
+`팀 5명, 공동 팀장` `2026.07 ~ 08` · [저장소](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-4Team) · [배포 사이트](https://cardops-frontend.onrender.com/)
+
+이탈 확률(분류), 예상 대비 실제 거래 차이인 '활동성 갭'(회귀), 고객군(군집)으로 위험 고객을 나눠 부서별 대시보드로 보여 줍니다.
+
+- **내 역할** 활동성 갭 회귀 모델, 분석 API·대시보드, 위험 고객 판정 규칙 보완, 팀원 코드 리뷰·병합
+- **결과** R²가 높은 모델 대신 이탈 판별력으로 모델을 골라 활동성 갭 AUC **0.63 → 0.73**, 갭 하위 20%가 잡은 이탈자 **30.9% → 43.7%** (Test 2,026명)
+- **기술** Python·scikit-learn·LightGBM·XGBoost, FastAPI·MySQL, React·TypeScript
+
+### 4. CoWrite: 말로 MIDI를 고치는 작곡 에이전트
+
+`개인` `2026.10 ~ 진행 중` · [저장소](https://github.com/Overlay1010/cowrite)
+
+"하이햇 약하게, 살짝 스윙 넣어줘"라고 말하면 에이전트가 편집 도구를 고르고, 코드가 계산한 결과를 원래 소리와 번갈아 들은 뒤 적용합니다.
+
+- **설계** LLM에는 도구 선택과 설명만 맡기고, 음 계산·조성 분석·화음 점검은 직접 만든 엔진이 합니다.
+- **결과** 정답이 있는 명령·대화 에이전트 평가 **157/157**
+- **결과** 조성 분석 37곡에서 LLM 단독 평균 17곡, 직접 만든 엔진 **25곡** (버그 수정 후 28곡)이라 분석은 엔진에 맡김
+- **기술** Python·FastAPI·Anthropic Claude API(도구 호출), React·TypeScript, pytest·자체 LLM 평가 하네스
+
+### 5. JeGap: 서울 아파트 적정가 예측
+
+`개인` `2026.08 ~ 진행 중` · [저장소](https://github.com/Overlay1010/jegap)
+
+공공데이터만으로 거래 시점의 적정가와 80% 범위를 계산해, 호가가 범위의 어느 쪽인지 지도 화면으로 보여 줍니다.
+
+- **내 역할** 데이터 수집부터 Feature·모델·서빙 패키지·API·지도 화면까지 혼자 진행
+- **결과** 오차율 **5.19%**, 같은 단지·면적 직전 실거래가를 그대로 쓸 때(6.67%)보다 낮음
+- **검증** 모든 Feature에 거래 시점 공표 규칙을 걸고(201개), 서빙 값이 학습 값과 같은지 234,302행으로 테스트
+- **기술** Python·LightGBM·Optuna, FastAPI·PostgreSQL, React·Leaflet
+- **상태** LLM 상담과 배포는 설계 단계입니다.
+
+### 그 밖의 프로젝트
+
+- [서울시 공영주차장 통합 정보 서비스](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-1st-6Team) `팀 4명` `2026.06 ~ 07`: 공공데이터·리뷰 기반 주차장 비교, DB 설계·Streamlit 화면 담당
 
 ---
 
-### 🚀 Featured Projects
+## 🛠 기술
 
-#### 🧑‍🏫 [FOvia lxp](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-2Team) · AI 에이전트 기반 학습 플랫폼 `4인 팀` `2026.09 ~ 진행 중`
-
-- 학습 관리 서비스에 AI 코치·채용공고 추천·공부방 노트·코드 튜터를 붙인 LXP (React · Expo · Django · FastAPI)
-- **내 역할** AI 코치 에이전트와 학습·채용 AI 기능 고도화, React 웹·Expo 화면 · [소개 사이트](https://lxp-website.vercel.app)
-
-#### 🎓 [PLAYDATA LXP](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-3rd-2Team) · AI 취업·학습 코치 `4인 팀` `2026.09`
-
-- 이력서로 맞는 채용공고를 추천하고 공고에 맞춰 이력서를 첨삭하는 RAG 서비스 (LangGraph · Pinecone · FastAPI)
-- **내 역할** 채용공고 **2.3만 건** 수집·임베딩 파이프라인, 추천·검색 RAG, 이력서 첨삭 · 상위 6건 오추천률 **7.7%**
-
-#### 💳 [CardOps](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-4Team) · 신용카드 고객 이탈 조기경보 `5인 팀 · 팀장` `2026.07 ~ 08`
-
-- 분류·회귀·군집을 결합해 이탈 위험 고객을 일찍 찾는 ML 서비스 (scikit-learn · XGBoost · React)
-- **내 역할** 주제 제안, 모델링 리드, 대시보드 · 활동성 갭 이탈 판별 **AUC 0.73** · [배포 사이트](https://cardops-frontend.onrender.com/)
-
-#### 🏢 [JeGap (제값)](https://github.com/Overlay1010/jegap) · ML 적정가 예측 · LLM 상담 서울 아파트 B2C 서비스 `개인` `2026.08 ~ 진행 중`
-
-- "제값 주고 사는 건가?"에 답하는 서비스. 실거래 **23만 건**으로 적정가 · 오차 범위 · 적정가 대비 등급을 내고, LLM이 근거를 설명 · 상담 (Python · LightGBM · Django · FastAPI)
-- **현재** 데이터 수집 · Feature · ML 모델(V2) · 집 단위 재점검(V3) 완료, 다음은 웹 · LLM 상담(V4)
-- **내 역할** 데이터 수집부터 피처 설계·모델링·검증까지 혼자 진행 · 적정가 오차(MAPE) **5.35%**, 직전 실거래가를 그대로 쓸 때(6.67%)보다 정확
-
-<br>
-
-### 🗂 Other Projects
-
-- 🅿️ [서울시 공영주차장 통합 정보 서비스](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-1st-6Team) `4인 팀` `2026.06 ~ 07` — 공공데이터·리뷰 기반 주차장 비교, DB 설계·Streamlit 담당
-
----
-
-### 🛠 Tech Stack
-
-**Language**
+**언어**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 </p>
 
@@ -76,27 +104,32 @@
 <p>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
-**LLM / Agent**
+**LLM·에이전트**
 
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white"/>
 </p>
 
-**Backend**
+**백엔드**
 
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
-**Frontend**
+**프론트엔드**
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
@@ -105,7 +138,7 @@
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
-**Database**
+**데이터베이스**
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
@@ -114,21 +147,30 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
 </p>
 
-**Tools**
+**도구·인프라**
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </p>
 
 ---
 
-### 📊 GitHub Activity
+## 🎓 교육
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Overlay1010&background=0F2027&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9FB3C8&dates=6B8BA4&stroke=203A43&hide_border=true&border_radius=10" alt="GitHub Streak" />
-</p>
+- **SK네트웍스 Family AI 캠프 34기** 수료 (2026.06 ~ 2026.12)
+- **한양사이버대학교** 응용소프트웨어학과 졸업 (2024.03 ~ 2026.02)
+- **수원과학대학교** 실용음악학과 졸업 (2015.03 ~ 2017.02): CoWrite의 화성 분석 엔진에 음악 전공 경험을 살렸습니다.
+
+---
+
+## 📫 연락처
+
+- Email: overlay1010@gmail.com
+- GitHub: [github.com/Overlay1010](https://github.com/Overlay1010)
 
 <!-- 🐍 잔디 먹는 뱀 (.github/workflows/snake.yml → output 브랜치) -->
 <p align="center">
@@ -136,15 +178,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Overlay1010/Overlay1010/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/Overlay1010/Overlay1010/output/github-snake.svg" />
   </picture>
-</p>
-
----
-
-### 📫 Contact
-
-<p align="center">
-  <a href="mailto:overlay1010@gmail.com"><img src="https://img.shields.io/badge/Gmail-overlay1010%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/Overlay1010"><img src="https://img.shields.io/badge/GitHub-Overlay1010-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 <!-- Footer -->
